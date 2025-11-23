@@ -1,0 +1,1 @@
+exports.AdminPage = class AdminPage{constructor(p){this.page=p;}};

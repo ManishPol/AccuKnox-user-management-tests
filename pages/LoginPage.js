@@ -1,0 +1,1 @@
+exports.LoginPage = class LoginPage{constructor(p){this.page=p;}};
